@@ -1,0 +1,728 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-wrap: pretty;
+}
+
+:root {
+    --primaryColour: #0066b1;
+    --secondaryColour: #666666;
+    --tertiaryColour: #333333;
+    --darkColour: #000000;
+    --lightColour: #ffffff;
+    --headingFont: 2.5rem;
+    --regularFont: 1.6rem;
+    --ffPrimary: "BMW Type Next", sans-serif;
+    --ffSecondary: "Arial", sans-serif;
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: var(--ffPrimary);
+    font-size: var(--regularFont);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    font-optical-sizing: auto;
+}
+
+h1 {
+    font-family: bmwTypeNextWeb, "Arial Fallback", Arial, sans-serif;
+    color: #ece7e7;
+    font-size: 150px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+h2 {
+    font-family: bmwTypeNextWeb, "Arial Fallback", Arial, sans-serif;
+    color: #f9f7f7;
+    font-size: 4rem;
+    font-weight: 300;
+    line-height: 1.5;
+    margin-bottom: 2rem;
+}
+
+.header2 h2 {
+    font-family: bmwTypeNextWeb, "Arial Fallback", Arial, sans-serif;
+    color: #171717;
+    font-size: 3rem;
+    font-weight: 200;
+    line-height: 1.5;
+    margin-bottom: 2rem;
+    text-wrap: balance;
+}
+
+h6 {
+    font-family: bmwTypeNextWeb, "Arial Fallback", Arial, sans-serif;
+    color: #262626;
+    font-size: 4rem;
+    font-weight: 100;
+    line-height: 1.5;
+    margin-bottom: 2rem;
+}
+
+p {
+    font-family: bmwTypeNextWeb, "Arial Fallback", Arial, sans-serif;
+    color: #f9f6f6;
+    font-size: 1.6rem;
+    font-weight: 300;
+    line-height: 1.5;
+}
+
+.p1 p {
+    font-family: bmwTypeNextWeb, Arial, Helvetica, Roboto, sans-serif;
+    color: #0f0f0f;
+    font-size: 26px;
+    font-weight: 300;
+    line-height: 1.5;
+    text-wrap: balance;
+}
+
+.list1 a {
+    font-family: bmwTypeNextWeb, "Arial Fallback", Arial, sans-serif;
+    color: #0f0f0f;
+    font-size: 1.6rem;
+    font-weight: 300;
+    line-height: 1.5;
+}
+
+i {
+    color: white;
+
+}
+
+button {
+    /* background-color: var(--primaryColour);
+    color: var(--lightColour); */
+    cursor: pointer;
+    border: none;
+    /* border-radius: 0.5rem; */
+    padding: 1rem 2rem;
+    /* transition: background-color 0.2s ease; */
+
+}
+
+button:hover {
+    /* background-color: var(--lightColour); */
+    /* color: var(--darkColour); */
+    /* transition: background-color 0.2s ease; */
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    text-wrap: balance;
+}
+
+input,
+text,
+button {
+    font-family: inherit;
+    font-size: inherit;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+li {
+    list-style: none;
+    text-decoration: none;
+}
+
+a {
+    text-decoration: none;
+
+}
+
+/* *{
+    outline: 2px solid palegreen;
+} */
+
+.componentSpacing {
+    margin: 0 1rem;
+}
+
+.screenSize {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.screenSize2 {
+    max-width: 990px;
+    margin: auto;
+}
+
+.grid-1 {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 0rem 2rem;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 0rem 2rem;
+    gap: 2.5rem;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 1rem;
+    row-gap: 1rem 0rem;
+    padding: 1rem 2rem;
+    gap: 2.5rem;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 1rem;
+    row-gap: 1rem 0rem;
+    padding: 1rem 2rem;
+    gap: 2.5rem;
+}
+
+.dflex {
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    justify-content: center;
+}
+
+.dflex1 {
+    display: flex;
+    align-items: start;
+    justify-content: space-around;
+}
+.dflex3{
+ display: flex;
+ flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+.dflex-col {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.dflex-start {
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    justify-content: start;
+}
+
+.dflex-end {
+    display: flex;
+    /* background-color: #0066b1; */
+    flex-direction: row;
+    /* makes top to bottom align */
+    align-items: end;
+    /* Behaves like a justify-content */
+    justify-content: end;
+    /* Behaves like a aligntems */
+    text-align: end;
+}
+
+.dflex2 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center; 
+    gap: 3rem; 
+}  
+
+header {
+    width: 100%;
+    height: auto;
+}
+
+main {
+    width: 100%;
+    height: auto;
+}
+
+footer {
+    width: 100%;
+    height: auto;
+}
+
+/* navBar Starts here */
+
+header {
+    background: linear-gradient(90deg, #000000, transparent 70%), url(./assets/G70_banner_16to7\ \(1\).webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 90vh;
+    max-width: 100%;
+}
+
+ul .navmodellist {
+    /* background-color: darkmagenta; */
+    display: flex;
+    flex-direction: row;
+    /* makes top to bottom align */
+    align-items: center;
+    /* Behaves like a justify-content */
+    justify-content: space-around;
+    /* Behaves like a aligntems */
+    text-align: center;
+    text-decoration: none;
+    
+}
+
+.navmodellist{
+list-style: none;
+display: flex;
+    font-size: 1.5rem;
+        text-decoration: none;
+        font-weight: 500;
+        gap: 3rem;
+        margin-right: 10rem;
+} 
+
+.navBmwComponent {
+    margin: 0;
+    padding: 0 clamp(1rem, 6.3vw, 12rem);
+}
+
+.navBmwcontainer {
+    /* position: relative; */
+    /* text-align: start; */
+    padding: 0;
+    font-size: 3rem;
+    font-weight: 500;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #f9f7f7;
+}
+
+
+.navBmwcontainer.screenSize {
+    max-width: 100%;
+    margin: 0;
+}
+.navBmwBox img {
+    display: flex;
+    align-items: start;
+    justify-content: start;
+}
+
+.navBmwmodelBox a {
+    color: #fffefe;
+}
+
+/* navbar icon */
+.navList {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.navList a {
+    color: white;
+    width: auto;
+    height: auto;
+    margin-left:0;
+}
+
+.navList a i {
+    font-size: 1.5rem;
+    white-space: nowrap;
+    /* font-weight: 400; */
+}
+.navmodellist a{
+    color: white;
+    white-space: nowrap;
+}
+
+.navBmwBody figure img {
+    width: auto;
+    height: 5rem;
+}
+
+.navBmwBody {
+    /* background-color: #de0c0c; */
+    /* border-bottom: 2rem #f9f7f7; */
+     /* grid-template-columns: auto 1fr; */
+     width: 100%;
+     align-items: center;
+}
+
+/* hero text */
+.BMseries {
+    padding: 3rem 2rem;
+}
+.BMseries .seriesTag {
+    letter-spacing: 1rem;
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+}
+.BMseries h1 {
+    line-height: 1;
+    color: #fff;
+    margin-bottom: 2rem;
+    font-size: 17rem;
+}
+.BMseries .seriesName {
+    font-size: 2.8rem;
+    color: #fff;
+}
+.BMseries .seriesPrice {
+    font-size: 2.2rem;
+    color: #fff;
+    margin-bottom: 3rem;
+}
+
+.BMseries.screenSize {
+    max-width: 100%;
+    margin: 0;
+    padding: 6rem clamp(2rem, 6.3vw, 12rem);
+}
+
+.knowMoreBtn {
+    background: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+    border-radius: 0.5rem;
+    padding: 1.8rem 4rem;
+    font-weight: 500;
+}
+.knowMoreBtn:hover {
+    /* background: #fff; */
+        border: 2px solid #fff;
+        border-radius: 0.5rem;
+}
+
+/* floating chat button */
+.chatBtn {
+    position: fixed;
+    right: 3rem;
+    bottom: 3rem;
+    width: 6rem;
+    height: 6rem;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,.3);
+    z-index: 99;
+}
+.chatBtn i {
+    color: #000;
+    font-size: 2rem;
+}
+
+/* hero section start here */
+
+.heroFindBox {
+    justify-content: center;
+    margin: 2rem;
+    font-weight: 200; 
+
+}
+
+.cardhead{
+    display: flex;
+    /* text-align: center; */
+    /* align-items: center; */
+    justify-content: center;
+}
+
+.cardmain{
+        display: flex;
+    /* text-align: center; */
+    /* align-items: center; */
+    justify-content: center;
+}
+
+.cardbutton{
+        display: flex;
+    /* text-align: center; */
+    /* align-items: center; */
+    justify-content: center; 
+}
+
+.BmwFunctionBody{
+    /* background-color: blueviolet; */
+}
+
+.BmwIcomponent {
+    background: linear-gradient(90deg, #000000, transparent 70%), url(./assets/colorswitch_3to2.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    vertical-align: middle;
+
+}
+
+.BmwIcontainer {
+
+    /* text-align: start; */
+    padding: 33rem 0rem;
+    width: 100%;
+    margin: 4rem 0rem;
+    /* gap: 550rem; */
+}
+
+.BmwXcomponent{
+    background: linear-gradient(90deg, #000000, transparent 70%), url(./assets/Homepage_x1_Desk_new_3to2.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.BmwXcontainer{
+     /* text-align: start; */
+    padding: 33rem 0rem;
+    width: 100%;
+    margin: 4rem 0rem;
+    /* gap: 550rem; */
+}
+
+.BmwXMcomponent {
+    background: linear-gradient(90deg, #262626, transparent 70%), url(./assets/banner-x6-m60i_3to2.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 33rem 0rem;
+    width: 100%;
+    margin: 4rem 0rem;
+}
+
+.Bmwofferscontainer {
+    margin: 10rem 0rem;
+}
+
+.BmwofferBlock{
+    /* background-color: blueviolet; */
+    margin-right:10rem ;
+
+}
+
+.BmwofferBox{
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+        vertical-align: middle;
+        margin-top: 15rem;
+        
+}
+
+.BmwofferBox h2{
+    font-family: bmwTypeNextWeb, "Arial Fallback", Arial, sans-serif;
+    color: #171717;
+    font-size: 3rem;
+    font-weight: 200;
+    line-height: 1.5;
+    /* text-align: start; */
+   /* margin-top: 10rem;  */
+    text-wrap:balance;
+    /* margin-left: 3rem; */
+    /* padding-left:50rem ; */
+}
+
+.BmwofferBox p{
+     font-family: bmwTypeNextWeb, Arial, Helvetica, Roboto, sans-serif;
+    color: #0f0f0f;
+    font-size: 16px;
+    font-weight: 200;
+    line-height: 1.5;
+    text-wrap: balance;
+    /* text-align: center; */
+    /* background-color: #0066b1;   */
+}
+
+.BmwoffersBox img {
+    /* display: flex;
+    width: 100%;
+     */
+    /* margin: auto; */
+        vertical-align: middle;
+        height:auto;
+        width: 100%;
+   
+}
+
+.knowmore-btn {
+    border:none;
+    display: flex-start;
+    /* align-items: center; */
+    gap: 12px;
+    color: #111;
+    font-size: 20px;
+    font-weight: 400;
+    /* margin-right: 2rem; */
+    background: transparent;
+    text-wrap: balance;
+}
+
+.knowmore-btn i{
+    color: #000;
+    text-wrap: balance;
+}
+
+.signupContainer{
+    background-color: #c4c4c4b3;
+}
+
+.signupBody{
+    border-top: 1px solid gray ; 
+    border-bottom: 1px solid gray ;
+    padding: 2rem;
+}
+
+.signup-btn{
+    border:none;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: #111;
+    font-size: 20px;
+    font-weight: 400;
+    margin-left: 2rem;
+    background: transparent;
+    text-wrap: nowrap;
+}
+
+.Latestnews{
+    margin-left: 2rem;
+    text-wrap: nowrap;
+    font-size: 10px;
+    font-weight: 200;
+}
+
+.signup-btn i{
+    color: #000;
+    text-wrap: nowrap;
+}
+
+.socialmeadialinksBox img {
+    width: auto;
+    height: 3rem;
+
+}
+
+.socialmeadialinksBox{
+    display: flex;
+    padding: .75rem;
+    width: 100%;
+}
+
+.copyrightsBox{
+    display: flex;
+    justify-content: left;
+    margin: 2rem;
+    gap: 2rem;
+    
+}
+
+.copyrightsBox p{
+      font-family: bmwTypeNextWeb, Arial, Helvetica, Roboto, sans-serif;
+    color: #0f0f0f;
+    font-weight: 300;
+    line-height: 1.5;
+    text-wrap: balance;
+}
+
+.copyrightContainer{
+    border-top: 1px  solid black ;
+    background-color: #c4c4c4b3;
+}
+
+
+/* TABLET RESPONSIVE CODE */
+
+/* @media (min-width: 769px) and (max-width: 992px)  tablet */
+@media (min-width:769px) and (max-width: 992px) {
+
+    .grid-2,
+    .grid-3 {
+        grid-template-columns: 1fr 1fr;
+        padding: 0rem 1rem;
+    }
+
+    .grid-4 {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        padding: 0rem 1rem;
+    }
+
+    .heroSection h1 {
+        font-size: 5rem;
+    }
+
+    .menuCupBox h2 {
+        margin: 0rem 0rem 1rem;
+    }
+
+    .headerBlock h2 {
+        margin: 0rem 0rem 1rem;
+    }
+
+    .facility h6 {
+        font-size: 2rem;
+        margin: 1rem 0rem;
+    }
+
+    .headingimage {
+        justify-content: center;
+    }
+}
+
+/* Find your BMW cards */
+
+
+
+.BmwFunctionBox i,
+.BmwtestdriveBox i,
+.BmwBulidBox i {
+    color: #2f2f2f;
+    font-size: 4rem;
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.BmwFunctionBox button,
+.BmwtestdriveBox button,
+.BmwBulidBox button {
+    background: transparent;
+    /* color: #000; */
+    border: 1px solid #262626;
+    /* padding: 1.8rem 3rem; */
+    border-radius: 0.3rem;
+    
+    
+    /* font-weight: 300; */
+}
+.BmwFunctionBox button:hover,
+.BmwtestdriveBox button:hover,
+.BmwBulidBox button:hover {
+    /* background: #262626; */
+    /* color: #fff; */
+        border: 3px solid ;
+
+}
